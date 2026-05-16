@@ -1,0 +1,6 @@
+{
+  "name": "StyleMe AI",
+  "description": "Your expert personal fashion stylist and wardrobe assistant. Get personalized outfit combinations based on your clothes and the occasion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
